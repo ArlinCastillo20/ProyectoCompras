@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lista de Compras</string>
+    <string name="nueva_compra">Nueva Compra</string>
+    <string name="filtrar_fecha">Filtrar por Fecha</string>
+    <string name="todos">Todos</string>
+    <string name="comprado">Comprado</string>
+    <string name="pendiente">Pendiente</string>
+    <string name="fecha">Fecha</string>
+    <string name="precio">Precio</string>
+    <string name="descripcion">Descripción</string>
+    <string name="nombre_producto">Nombre del producto</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="aceptar">Aceptar</string>
+    <string name="fecha_inicial">Fecha inicial</string>
+    <string name="fecha_final">Fecha final</string>
+    <string name="aplicar">Aplicar</string>
+    <string name="limpiar">Limpiar</string>
+    <string name="esta_semana">Esta semana</string>
+    <string name="este_mes">Este mes</string>
+    <string name="hoy">Hoy</string>
+    <string name="filtros">Filtros</string>
+    <string name="ya_comprado">¿Ya está comprado?</string>
+    <string name="sin_descripcion">Sin descripción</string>
+    <string name="campo_requerido">Campo requerido</string>
+    <string name="precio_invalido">Precio inválido</string>
+</resources>
+
